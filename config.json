@@ -1,0 +1,23 @@
+{
+  "model": "birefnet-general-lite",
+  "cuda_device": 0,
+  "canvas_size": 1000,
+  "product_fill": 0.8,
+  "alpha_threshold": 20,
+  "post_process_mask": false,
+  "resampling": "LANCZOS",
+  "webp_quality": 95,
+  "webp_method": 4,
+  "webp_lossless": false,
+  "extensions": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".webp",
+    ".bmp",
+    ".tif",
+    ".tiff"
+  ],
+  "poll_seconds": 1,
+  "settle_seconds": 5
+}

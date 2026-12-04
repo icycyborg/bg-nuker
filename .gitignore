@@ -1,0 +1,37 @@
+# Private images and processing data
+/INPUT/*
+/OUTPUT/*
+/PROCESSED/*
+/FAILED/*
+/TEST/
+/LOGS/*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# AI model weights
+*.onnx
+*.pth
+*.safetensors
+
+# Backups
+*.bak
+*.tmp
+*-stable.py
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Keep empty directories
+!.gitkeep

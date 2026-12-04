@@ -1,0 +1,3 @@
+Pillow
+rembg
+onnxruntime-gpu[cuda,cudnn]
