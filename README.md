@@ -1,3 +1,4 @@
+```
 ██████╗  ██████╗ ███╗   ██╗██╗   ██╗██╗  ██╗███████╗██████╗
 ██╔══██╗██╔════╝ ████╗  ██║██║   ██║██║ ██╔╝██╔════╝██╔══██╗
 ██████╔╝██║  ███╗██╔██╗ ██║██║   ██║█████╔╝ █████╗  ██████╔╝
@@ -8,9 +9,7 @@
               D R O P .  N U K E .  N O R M A L I Z E .
 
              [ CUDA ACCELERATED ]    [ VERSION 1.1.0 ]
-
-A local, GPU-accelerated AI background removal and
-product image normalization utility for Windows.
+```
 
 ## Features
 
