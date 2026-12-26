@@ -1,6 +1,8 @@
 # Private images and processing data
 /INPUT/*
 /OUTPUT/*
+/FROST_INPUT/*
+/FROST_OUTPUT/*
 /PROCESSED/*
 /FAILED/*
 /TEST/
